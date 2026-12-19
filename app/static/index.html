@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f9ff"><title>AI Council — یک سؤال، چند ذهن، یک پاسخ</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✳</div><div><b>AI Council</b><small>یک سؤال، چند ذهن، یک پاسخ</small></div></div>
+      <button class="new-chat" id="newChat">＋ گفت‌وگوی جدید</button>
+      <div class="side-label">درباره شورا</div>
+      <div class="side-note">در پشت صحنه، چند مرحله تحلیل، حل، نقد و اصلاح انجام می‌شود. فقط پاسخ نهایی نمایش داده می‌شود.</div>
+      <div class="side-bottom"><span class="status-dot"></span> موتور شورا آماده است</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✳ AI Council</div><span class="pill">زنجیره همکاری هوشمند</span></header>
+      <section class="content" id="content">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>✳</span></div>
+          <div class="eyebrow">MULTI-MODEL INTELLIGENCE</div>
+          <h1>یک سؤال، <em>چند ذهن،</em><br>یک پاسخ بهتر.</h1>
+          <p>درخواستت را بنویس. شورای هوش مصنوعی آن را تحلیل می‌کند، پاسخ می‌سازد، نقد می‌کند و نسخه نهایی را ارائه می‌دهد.</p>
+          <div class="suggestions">
+            <button class="suggestion">یک مفهوم سخت را ساده توضیح بده</button>
+            <button class="suggestion">این ایده را از نظر فنی بررسی کن</button>
+            <button class="suggestion">برایم یک برنامه مرحله‌ای طراحی کن</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <form class="composer" id="chatForm">
+        <textarea id="prompt" rows="1" maxlength="12000" placeholder="هر چیزی که می‌خواهی از شورا بپرسی..." required></textarea>
+        <div class="composer-foot"><span>پاسخ‌ها ممکن است خطا داشته باشند؛ موارد مهم را بررسی کن.</span><button id="send" type="submit" aria-label="ارسال">↑</button></div>
+      </form>
+      <footer>AI Council · نسخه آزمایشی شخصی · کلیدهای API در سرور نگهداری می‌شوند</footer>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body></html>
